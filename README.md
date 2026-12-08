@@ -38,6 +38,7 @@ Website KasirKu dirancang untuk memudahkan kasir dalam mengelola data penjualan 
 <p>
 Logo berbentuk bendera dengan tangan mengepal yang sedang memegang kebab dan dikelilingi oleh teks Republic Kebab Premium. Menggunakan warna oranye yang memberikan kesan menggugah selera.
 </p>
+<img src="s.jpg">
 
 <p><b>Fungsi Perlindungan:</b></p>
 
