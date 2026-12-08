@@ -1,12 +1,3 @@
-<h1 align="center">TUGAS HAKI RPL - KASIRKU</h1>
-
-<p align="center">Disusun Oleh: <b>FAQIH HALIM GUMILAR</b></p>
-
-- **Kelas / Jurusan:** XI RPL 1
-- **Mata Pelajaran:** Konsentrasi Keahlian RPL (PKK)
-- **Tanggal Penyelesaian:** 16 November 2026
-
-<hr>
 
 <h2>A. Identitas Produk Perangkat Lunak</h2>
 
