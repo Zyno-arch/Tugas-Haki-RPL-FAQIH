@@ -1,37 +1,59 @@
-<h1>A. Identitas Produk Perangkat Lunak</h1>
+<h1 align="center">TUGAS HAKI RPL - KASIRKU</h1>
 
-Nama Aplikasi: KasirKu
+<p align="center">Disusun Oleh: <b>FAQIH HALIM GUMILAR</b></p>
 
-Kategori Produk: Aplikasi Kasir
+- **Kelas / Jurusan:** XI RPL 1
+- **Mata Pelajaran:** Konsentrasi Keahlian RPL (PKK)
+- **Tanggal Penyelesaian:** 16 November 2026
 
-Deskripsi Singkat Fungsi Aplikasi:
+<hr>
 
+<h2>A. Identitas Produk Perangkat Lunak</h2>
+
+<p><b>1. Nama Aplikasi / Software:</b> KasirKu</p>
+
+<p><b>2. Kategori Produk:</b> Aplikasi Kasir</p>
+
+<p><b>3. Deskripsi Singkat Fungsi Aplikasi:</b></p>
+
+<p>
 Website KasirKu dirancang untuk memudahkan kasir dalam mengelola data penjualan harian. Website ini berfungsi untuk memproses pesanan, memantau laporan penjualan, dan melihat riwayat transaksi sebelumnya.
+</p>
 
-B. Analisis Perlindungan HAKI Produk
+<hr>
 
-1. Hak Cipta (Copyright)
+<h2>B. Analisis Perlindungan HAKI Produk</h2>
 
-Objek yang Dilindungi:
+<h3>1. Hak Cipta (Copyright)</h3>
 
-Kode Sumber (Source Code) HTML/VSC untuk antarmuka pengguna (frontend) dan REST API Node.js (backend).
+<b>Objek yang Dilindungi:</b>
 
-Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Canva (file layout, skema warna, dan ikon kustom).
+<ul>
+    <li>Kode Sumber (Source Code) HTML/VSC untuk antarmuka pengguna (frontend) dan REST API Node.js (backend).</li>
+    <li>Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Canva (file layout, skema warna, dan ikon kustom).</li>
+    <li>Dokumen Petunjuk Penggunaan (User Manual) berbentuk PDF untuk kasir.</li>
+</ul>
 
-Dokumen Petunjuk Penggunaan (User Manual) berbentuk PDF untuk kasir.
+<p><b>Pernyataan Hak Cipta:</b></p>
 
-Pernyataan Hak Cipta:
+<p>Hak Cipta © 2026 oleh Faqih Halim Gumilar. Seluruh hak dilindungi undang-undang.</p>
 
-Hak Cipta © 2026 oleh Faqih Halim Gumilar. Seluruh hak dilindungi undang-undang.
+<h3>2. Merek (Trademark)</h3>
 
-2. Merek (Trademark)
+<p><b>Nama Brand:</b> KasirKu</p>
 
-Nama Brand: KasirKu
+<p><b>Logo & Elemen Visual:</b></p>
 
-Logo & Elemen Visual:
-
+<p>
 Logo berbentuk bendera dengan tangan mengepal yang sedang memegang kebab dan dikelilingi oleh teks Republic Kebab Premium. Menggunakan warna oranye yang memberikan kesan menggugah selera.
+</p>
 
-Fungsi Perlindungan:
+<p><b>Fungsi Perlindungan:</b></p>
 
-Mencegah pengembang lain menggunakan nama atau logo yang dapat membingungkan konsumen.
+<p>
+Mencegah pengembang lain menggunakan nama atau logo yang membingungkan konsumen.
+</p>
+
+<hr>
+
+<p align="center">© 2026 Faqih Halim Gumilar - KasirKu</p>
