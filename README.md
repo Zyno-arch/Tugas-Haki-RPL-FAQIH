@@ -1,4 +1,4 @@
-A. Identitas Produk Perangkat Lunak
+<h1>A. Identitas Produk Perangkat Lunak</h1>
 
 Nama Aplikasi: KasirKu
 
