@@ -47,5 +47,3 @@ Mencegah pengembang lain menggunakan nama atau logo yang membingungkan konsumen.
 </p>
 
 <hr>
-
-<p align="center">© 2026 Faqih Halim Gumilar - KasirKu</p>
